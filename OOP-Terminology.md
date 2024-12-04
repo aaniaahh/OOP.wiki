@@ -1,10 +1,10 @@
-**Abstract Classes and Interfaces:**
+**Abstract Classes:**
 
 **Abstraction:**
 
-**Access Modifiers (Public, Private, Protected):**
+**Access Modifiers:** 
 
-**Attributes / Properties:**
+**Attributes:**
 
 **Class Variable:**
 
@@ -28,11 +28,13 @@
 
 **Friends:**
 
-**Generics and Templates:**
+**Generics:**
 
 **Inheritance:**
 
 **Instance Variable:**
+
+**Interfaces:**
 
 **Member Variable:**
 
@@ -54,15 +56,25 @@
 
 **Overloading:**
 
-**Polymorphism:**``
+**Polymorphism:**
 
-**Public / Private / Protected:**
+**Properties:**
+
+**Public:**
+
+**Private:** 
+
+**Protected:**
 
 **SOLID Principles:**
 
 **Static (Methods and Variables):**
 
-**Testing in OOP (Unit Testing, Test-Driven Development):**
+**Templates:**
+
+**Testing in OOP:**
+Unit Testing:
+Test-Driven Development):
 
 **UML Diagrams and Modeling:**
 
