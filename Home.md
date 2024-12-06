@@ -1,6 +1,6 @@
 ## Definitions:
 
-**Abstract Classes:**
+[**Abstract Classes:**](https://github.com/aaniaahh/OOP/wiki/Abstract-Class)
 
 In object-oriented programming, a class is designed only as a parent from which sub-classes MAY be derived, but it is not suitable for instantiation—often used to "abstract out" incomplete sets of features that may be shared by a group of sibling sub-classes that add variations of the missing pieces.
 
